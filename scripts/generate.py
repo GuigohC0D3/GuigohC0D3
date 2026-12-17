@@ -7,6 +7,8 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import hashlib
+import re
 import sys
 from pathlib import Path
 
@@ -50,8 +52,33 @@ def main() -> None:
     for name, svg in files.items():
         (OUT / name).write_text(svg, encoding="utf-8")
 
+    bust_readme_cache()
+
     print(f"{len(files)} SVGs gerados em {OUT.relative_to(ROOT)} "
           f"(dados: {stats['source']}, {stats['total']} contribuições)")
+
+
+def bust_readme_cache() -> None:
+    """Põe ?v=<hash> em cada SVG do README.
+
+    O GitHub guarda imagens em cache pela URL; com o hash na URL, toda
+    mudança num SVG aparece no perfil na hora.
+    """
+    readme = ROOT / "README.md"
+    if not readme.exists():
+        return
+    src = readme.read_text(encoding="utf-8")
+
+    def repl(m: re.Match) -> str:
+        f = OUT / m.group(1)
+        if not f.exists():
+            return m.group(0)
+        v = hashlib.sha1(f.read_bytes()).hexdigest()[:8]
+        return f"assets/generated/{m.group(1)}?v={v}"
+
+    out = re.sub(r"assets/generated/([\w.-]+\.svg)(?:\?v=[0-9a-f]+)?", repl, src)
+    if out != src:
+        readme.write_text(out, encoding="utf-8")
 
 
 if __name__ == "__main__":
