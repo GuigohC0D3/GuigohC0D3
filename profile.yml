@@ -1,0 +1,139 @@
+# ─────────────────────────────────────────────────────────────
+#  Conteúdo do perfil. Edite aqui e o GitHub Actions redesenha
+#  todos os SVGs. Nada de texto fica "chumbado" nos scripts.
+# ─────────────────────────────────────────────────────────────
+
+github_user: GuigohC0D3
+
+header:
+  name: Guilherme Werneck
+  role: Full Stack Developer
+  stack_line: .NET · React · TypeScript · Django · Node.js
+  place: Teresina · PI · Brasil
+  coords: "5.09°S  42.80°W"
+  stamp_text: "FEITO À MÃO · TERESINA · PIAUÍ · "
+  monogram: GW
+
+# As seções do README são as etapas do pipeline do cabeçalho.
+stages:
+  - { id: checkout, title: Quem sou }
+  - { id: log,      title: Trajetória }
+  - { id: build,    title: Em construção }
+  - { id: deps,     title: Caixa de ferramentas }
+  - { id: metrics,  title: Atividade }
+  - { id: deploy,   title: Contato }
+
+about:
+  text: >-
+    Desenvolvedor full stack em Teresina-PI. Gosto de levar uma ideia do
+    rascunho até produção: interface, API, banco e o pipeline que entrega
+    tudo isso. Trabalho com redes, desenvolvimento e QA, e nas horas vagas
+    tiro produtos do papel com o meu estúdio.
+  sheet:
+    - { label: Agora,       value: "Auxiliar de TI Jr · Nazária Distribuidora" }
+    - { label: Estúdio,     value: "Trinovalabs · sites e sistemas sob medida" }
+    - { label: Formação,    value: "Eng. de Software · iCEV · 2026" }
+    - { label: Construindo, value: "CondoHub · SaaS para lava-jatos" }
+    - { label: Foco,        value: "Arquitetura limpa, testes e CI/CD" }
+    - { label: Base,        value: "Teresina · Piauí · Brasil" }
+
+timeline:
+  - { date: "2023",     title: "Início em Eng. de Software", note: "iCEV" }
+  - { date: "ago 2024", title: "Estágio na Nazária",         note: "BEES B2B · QA" }
+  - { date: "jun 2025", title: "AWS Cloud Foundations",      note: "AWS Academy" }
+  - { date: "jan 2026", title: "Intro to Cybersecurity",     note: "Cisco" }
+  - { date: "mai 2026", title: "AWS Cloud Security",         note: "AWS Academy" }
+  - { date: "set 2026", title: "Efetivado + Trinovalabs",    note: "Auxiliar de TI Jr" }
+  - { date: "dez 2026", title: "Formatura",                  note: "Bacharel", highlight: true }
+
+# status: obra | ar | entregue  (vira o carimbo do card)
+# color:  copper | amber | patina | moss | rust
+projects:
+  - slug: condohub
+    title: CondoHub
+    kicker: SaaS · Condomínios
+    status: obra
+    color: copper
+    description: >-
+      Gestão de condomínio para síndicos: avisos, moradores e rotina do
+      prédio num só lugar. Sendo refeito do zero com ambientes separados.
+    tags: [SaaS, Render, Trinovalabs]
+    url: https://trinovalabs.com.br
+    private: true
+
+  - slug: lava-jato
+    title: SaaS Lava-Jato
+    kicker: SaaS · PWA · Serviços
+    status: obra
+    color: patina
+    description: >-
+      Fila ao vivo pelo WhatsApp, vistoria por foto e fidelidade pela
+      placa. Entrada do carro registrada em menos de 60 segundos.
+    tags: [Django, React, PostgreSQL, Celery]
+    url: https://trinovalabs.com.br
+    private: true
+
+  - slug: site-nazaria
+    title: Site Nazária
+    kicker: Web · Institucional
+    status: obra
+    color: amber
+    description: >-
+      Novo site oficial da Nazária Distribuidora, saindo do WordPress
+      para um front em React com API própria em .NET.
+    tags: [React, TypeScript, .NET]
+    url: https://github.com/GuigohC0D3
+    private: true
+
+  - slug: circulo-de-fogo
+    title: Círculo de Fogo
+    kicker: TCC · Dados · Piauí
+    status: entregue
+    color: rust
+    description: >-
+      Previsão da propagação de incêndios no Piauí com o modelo de
+      Rothermel e focos de calor do INPE. Virou pitch de startup.
+    tags: [Python, FastAPI, React]
+    url: https://github.com/jesleywendell/CirculoDeFogo
+    private: false
+
+  - slug: logforge
+    title: LogForge
+    kicker: Go · Sistemas distribuídos
+    status: obra
+    color: moss
+    description: >-
+      Agregador distribuído de logs escrito em Go: coleta, encaminha e
+      organiza eventos de vários serviços num ponto central.
+    tags: [Go, Concorrência, Docker]
+    url: https://github.com/GuigohC0D3/logforge
+    private: false
+
+  - slug: app-barbearia
+    title: App Barbearia
+    kicker: Mobile · Agendamento
+    status: entregue
+    color: copper
+    description: >-
+      Aplicativo de agendamento para barbearia, com app em Flutter e
+      backend em NestJS com Prisma.
+    tags: [Flutter, NestJS, Prisma]
+    url: https://github.com/GuigohC0D3
+    private: true
+
+toolbox:
+  - name: Linguagens
+    items: [TypeScript, JavaScript, C#, Python, Go, Dart, PHP, SQL]
+  - name: Front-end
+    items: [React, Next.js, Vue, Vite, Tailwind, shadcn/ui, Redux, Zustand, React Query]
+  - name: Back-end
+    items: [.NET, Node.js, NestJS, Express, Django, DRF, Flask, Laravel, GraphQL]
+  - name: Dados
+    items: [PostgreSQL, SQL Server, MySQL, MongoDB, Prisma]
+  - name: Infra & DevOps
+    items: [Docker, Kubernetes, AWS EC2, GitHub Actions, Git Flow, Render]
+  - name: Qualidade & Mobile
+    items: [Jest, Vitest, Cypress, Playwright, Sentry, TDD, Flutter]
+
+footer_quote: "Código bom é como madeira bem trabalhada: simples por fora, sólido por dentro."
+footer_sign: "feito à mão em Teresina-PI · atualizado sozinho todo dia"
