@@ -10,9 +10,11 @@ README à mão, porque a próxima execução sobrescreve.
 from __future__ import annotations
 
 import argparse
+import base64
 import hashlib
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 import yaml
 
@@ -102,6 +104,16 @@ def _esc(s: str) -> str:
     return s.replace("&", "&amp;").replace('"', "&quot;").replace("<", "&lt;")
 
 
+def _logo(contact: dict) -> str:
+    """Logo do badge: um ícone do simple-icons pelo nome, ou um SVG próprio
+    (logo_file) para marcas que o simple-icons não tem, como o LinkedIn."""
+    if contact.get("logo_file"):
+        svg = (ROOT / contact["logo_file"]).read_bytes()
+        data = "data:image/svg+xml;base64," + base64.b64encode(svg).decode()
+        return "logo=" + quote(data, safe="")
+    return f'logo={contact["logo"]}&logoColor=34d399'
+
+
 def build_readme(cfg: dict, rows) -> str:
     out = [
         "<!--",
@@ -121,8 +133,8 @@ def build_readme(cfg: dict, rows) -> str:
     out.append("")
     out.append('<p align="center">')
     for c_ in cfg.get("contacts", []):
-        out.append(f'  <a href="{c_["url"]}"><img src="https://img.shields.io/badge/{c_["label"]}-161b22'
-                   f'?style=for-the-badge&logo={c_["logo"]}&logoColor=34d399" alt="{_esc(c_["label"])}" /></a>')
+        out.append(f'  <a href="{c_["url"]}"><img src="https://img.shields.io/badge/{quote(c_["label"])}-161b22'
+                   f'?style=for-the-badge&{_logo(c_)}" alt="{_esc(c_["label"])}" /></a>')
     out.append("</p>")
     out.append("")
     out.append(f'<img src="{_src("footer.svg")}" width="100%" alt="{_esc(cfg["footer_sign"])}" />')
