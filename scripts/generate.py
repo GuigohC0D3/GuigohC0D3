@@ -33,10 +33,8 @@ def main() -> None:
     files = {
         "header.svg": c.header(cfg, stats),
         "about.svg": c.about(cfg),
-        "timeline.svg": c.timeline(cfg),
         "toolbox.svg": c.toolbox(cfg),
-        "ledger.svg": c.ledger(stats),
-        "rings.svg": c.rings(stats),
+        "activity.svg": c.activity(stats),
         "footer.svg": c.footer(cfg, stats),
     }
     total = len(cfg["stages"])
