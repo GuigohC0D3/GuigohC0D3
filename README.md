@@ -1,83 +1,47 @@
+<!--
+  Este README é montado a partir de SVGs gerados por scripts/generate.py.
+  Para mudar textos, projetos ou stack, edite profile.yml — não os SVGs.
+  O workflow .github/workflows/profile.yml redesenha tudo uma vez por dia.
+-->
 
-<!-- Banner -->
-![Image](https://github.com/user-attachments/assets/f60c19e2-3f63-473b-a442-240471607ca8)
+<img src="assets/generated/header.svg" width="100%" alt="Guilherme Werneck · Full Stack Developer · .NET, React, TypeScript, Django, Node.js" />
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Hi%2C+my+name+is+Guilherme+Ancheschi+Werneck+Pereira!;Full+Stack+Developer+passionate+about+technology.;Let's+change+the+world+with+code!" alt="Typing SVG" />
-</div>
+<img src="assets/generated/stage-01-checkout.svg" width="100%" alt="Etapa 01 · Quem sou" />
 
-<h3 align="center">A Passionate Full Stack Developer</h3>
+<img src="assets/generated/about.svg" width="100%" alt="Desenvolvedor full stack em Teresina-PI. Auxiliar de TI Jr na Nazária Distribuidora, fundador da Trinovalabs, Engenharia de Software no iCEV." />
 
----
+<img src="assets/generated/stage-02-log.svg" width="100%" alt="Etapa 02 · Trajetória" />
 
-<!-- Description -->
+<img src="assets/generated/timeline.svg" width="100%" alt="Linha do tempo: iCEV 2023, estágio na Nazária 2024, certificações AWS e Cisco, efetivação e Trinovalabs em 2026, formatura em dezembro de 2026" />
+
+<img src="assets/generated/stage-03-build.svg" width="100%" alt="Etapa 03 · Em construção" />
+
 <p align="center">
-I’m a lifelong learner passionate about <strong>technology, education</strong>, and <strong>transforming lives through code</strong>.  
-Currently focused on both <strong>frontend</strong> and <strong>backend development</strong>, exploring new tools and building purpose-driven projects.  
-Always learning, always coding. Let's change the world with code! 🚀
+  <a href="https://trinovalabs.com.br"><img src="assets/generated/project-condohub.svg" width="49%" alt="CondoHub — gestão de condomínio para síndicos" /></a>
+  <a href="https://trinovalabs.com.br"><img src="assets/generated/project-lava-jato.svg" width="49%" alt="SaaS para lava-jatos — fila ao vivo, vistoria por foto e fidelidade pela placa" /></a>
+  <a href="https://github.com/GuigohC0D3"><img src="assets/generated/project-site-nazaria.svg" width="49%" alt="Novo site da Nazária Distribuidora em React e .NET" /></a>
+  <a href="https://github.com/jesleywendell/CirculoDeFogo"><img src="assets/generated/project-circulo-de-fogo.svg" width="49%" alt="Círculo de Fogo — previsão de propagação de incêndios no Piauí" /></a>
+  <a href="https://github.com/GuigohC0D3/logforge"><img src="assets/generated/project-logforge.svg" width="49%" alt="LogForge — agregador distribuído de logs em Go" /></a>
+  <a href="https://github.com/GuigohC0D3"><img src="assets/generated/project-app-barbearia.svg" width="49%" alt="App Barbearia — Flutter com NestJS e Prisma" /></a>
 </p>
 
----
+<img src="assets/generated/stage-04-deps.svg" width="100%" alt="Etapa 04 · Caixa de ferramentas" />
 
-<!-- Tech Stack -->
-<h2 align="center">🛠️ Technology Stack</h2>
+<img src="assets/generated/toolbox.svg" width="100%" alt="Stack: TypeScript, C#, Python, Go; React, Next.js, Vue; .NET, NestJS, Django; PostgreSQL, SQL Server; Docker, Kubernetes, AWS, GitHub Actions; Jest, Cypress, Playwright, Flutter" />
+
+<img src="assets/generated/stage-05-metrics.svg" width="100%" alt="Etapa 05 · Atividade" />
+
+<img src="assets/generated/ledger.svg" width="100%" alt="Números do último ano no GitHub e linguagens mais usadas" />
+
+<img src="assets/generated/rings.svg" width="100%" alt="Contribuições por mês desenhadas como anéis de tronco de árvore, e ritmo por dia da semana" />
+
+<img src="assets/generated/stage-06-deploy.svg" width="100%" alt="Etapa 06 · Contato" />
+
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/guilherme-ancheschi-werneck-pereira/"><img src="https://img.shields.io/badge/LinkedIn-241d18?style=for-the-badge&logo=linkedin&logoColor=e3a857" alt="LinkedIn" /></a>
+  <a href="https://guilhermeancheschiwerneckpereiraportfoli-g05v.onrender.com"><img src="https://img.shields.io/badge/Portfólio-241d18?style=for-the-badge&logo=googlechrome&logoColor=e3a857" alt="Portfólio" /></a>
+  <a href="https://trinovalabs.com.br"><img src="https://img.shields.io/badge/Trinovalabs-241d18?style=for-the-badge&logo=rocket&logoColor=e3a857" alt="Trinovalabs" /></a>
+  <a href="https://instagram.com/guigohwerneck"><img src="https://img.shields.io/badge/Instagram-241d18?style=for-the-badge&logo=instagram&logoColor=e3a857" alt="Instagram" /></a>
 </p>
 
-
----
-
-<!-- GitHub Stats -->
-<h2 align="center">📊 GitHub Stats</h2>
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GuigohC0D3&theme=discord_old_blurple" />
-      </td>
-      <td>
-        <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GuigohC0D3&theme=discord_old_blurple" />
-      </td>
-      <td>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GuigohC0D3&theme=discord_old_blurple&utcOffset=8" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-
----
-
-<!-- Quote -->
-<p align="center"><i>"Technology can change the world. Code is the superpower."</i></p>
-
----
-
-<!-- Footer Contact -->
-<p align="center">
-  <a href="https://instagram.com/guigohwerneck" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</br>
-  <a href="https://github.com/GuigohC0D3" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  </br>
-  <a href="https://www.linkedin.com/in/guilherme-ancheschi-werneck-pereira/" target="_blank" style="text-decoration:none;">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a> </br>
-  <a href="https://guilhermeancheschiwerneckpereiraportfoli-g05v.onrender.com" target="_blank" style="text-decoration:none">
-    Portfolio
-  </a>
-</p>
+<img src="assets/generated/footer.svg" width="100%" alt="Código bom é como madeira bem trabalhada: simples por fora, sólido por dentro." />
