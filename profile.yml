@@ -85,17 +85,17 @@ projects:
     url: https://github.com/GuigohC0D3
     private: true
 
-  - slug: circulo-de-fogo
-    title: Círculo de Fogo
-    kicker: TCC · Dados · Piauí
-    status: entregue
+  - slug: site-trinovalabs
+    title: Site Trinovalabs
+    kicker: Web · Software house
+    status: ar
     color: rust
     description: >-
-      Previsão da propagação de incêndios no Piauí com o modelo de
-      Rothermel e focos de calor do INPE. Virou pitch de startup.
-    tags: [Python, FastAPI, React]
-    url: https://github.com/jesleywendell/CirculoDeFogo
-    private: false
+      Landing page do meu estúdio: sites institucionais, landing pages,
+      sistemas sob medida e automações para pequenos negócios.
+    tags: [TypeScript, Landing page, Trinovalabs]
+    url: https://trinovalabs.com.br
+    private: true
 
   - slug: logforge
     title: LogForge

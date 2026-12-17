@@ -20,7 +20,7 @@
   <a href="https://trinovalabs.com.br"><img src="assets/generated/project-condohub.svg" width="49%" alt="CondoHub — gestão de condomínio para síndicos" /></a>
   <a href="https://trinovalabs.com.br"><img src="assets/generated/project-lava-jato.svg" width="49%" alt="SaaS para lava-jatos — fila ao vivo, vistoria por foto e fidelidade pela placa" /></a>
   <a href="https://github.com/GuigohC0D3"><img src="assets/generated/project-site-nazaria.svg" width="49%" alt="Novo site da Nazária Distribuidora em React e .NET" /></a>
-  <a href="https://github.com/jesleywendell/CirculoDeFogo"><img src="assets/generated/project-circulo-de-fogo.svg" width="49%" alt="Círculo de Fogo — previsão de propagação de incêndios no Piauí" /></a>
+  <a href="https://trinovalabs.com.br"><img src="assets/generated/project-site-trinovalabs.svg" width="49%" alt="Site da Trinovalabs — landing page da software house" /></a>
   <a href="https://github.com/GuigohC0D3/logforge"><img src="assets/generated/project-logforge.svg" width="49%" alt="LogForge — agregador distribuído de logs em Go" /></a>
   <a href="https://github.com/GuigohC0D3"><img src="assets/generated/project-app-barbearia.svg" width="49%" alt="App Barbearia — Flutter com NestJS e Prisma" /></a>
 </p>
