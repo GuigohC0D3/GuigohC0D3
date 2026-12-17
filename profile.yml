@@ -122,7 +122,7 @@ toolbox:
     items: [Jest, Vitest, Cypress, Playwright, Sentry, TDD, Flutter]
 
 contacts:
-  - { label: LinkedIn,    logo: linkedin,     url: "https://www.linkedin.com/in/guilherme-ancheschi-werneck-pereira/" }
+  - { label: LinkedIn,    logo_file: assets/icons/linkedin.svg, url: "https://www.linkedin.com/in/guilherme-ancheschi-werneck-pereira/" }
   - { label: Portfólio,   logo: googlechrome, url: "https://guilhermeancheschiwerneckpereiraportfoli-g05v.onrender.com" }
   - { label: Trinovalabs, logo: rocket,       url: "https://trinovalabs.com.br" }
   - { label: Instagram,   logo: instagram,    url: "https://instagram.com/guigohwerneck" }
