@@ -366,7 +366,7 @@ def ledger(stats: dict) -> str:
                      kind="mono", weight=700, spacing=2))
     rows = [
         ("Contribuições", _num(stats["total"])),
-        ("Commits (com privados)", _num(stats["commits"])),
+        ("Commits", _num(stats["commits"])),
         ("Pull requests", _num(stats["prs"])),
         ("Revisões de código", _num(stats["reviews"])),
         ("Repositórios", f'{stats["repos"]}'),

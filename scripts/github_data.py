@@ -1,8 +1,7 @@
 """Coleta os números do perfil pela API GraphQL do GitHub.
 
-Com um token pessoal (secret PROFILE_TOKEN, escopo `repo` + `read:user`)
-entram também os repositórios e contribuições privadas. Sem token, ou com
---demo, gera dados de exemplo para você ver o layout localmente.
+No Actions usa o GITHUB_TOKEN padrão, que só enxerga dados públicos.
+Sem token, ou com --demo, gera dados de exemplo para ver o layout localmente.
 """
 from __future__ import annotations
 
