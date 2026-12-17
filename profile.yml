@@ -7,21 +7,17 @@ github_user: GuigohC0D3
 
 header:
   name: Guilherme Werneck
+  handle: ~/guigohc0d3
   role: Full Stack Developer
   stack_line: .NET · React · TypeScript · Django · Node.js
-  place: Teresina · PI · Brasil
-  coords: "5.09°S  42.80°W"
-  stamp_text: "FEITO À MÃO · TERESINA · PIAUÍ · "
-  monogram: GW
+  place: Teresina, PI
 
 # As seções do README são as etapas do pipeline do cabeçalho.
 stages:
-  - { id: checkout, title: Quem sou }
-  - { id: log,      title: Trajetória }
-  - { id: build,    title: Em construção }
-  - { id: deps,     title: Caixa de ferramentas }
+  - { id: about,    title: Sobre }
+  - { id: build,    title: Projetos }
+  - { id: deps,     title: Stack }
   - { id: metrics,  title: Atividade }
-  - { id: deploy,   title: Contato }
 
 about:
   text: >-
@@ -38,13 +34,13 @@ about:
     - { label: Base,        value: "Teresina · Piauí · Brasil" }
 
 timeline:
-  - { date: "2023",     title: "Início em Eng. de Software", note: "iCEV" }
-  - { date: "ago 2024", title: "Estágio na Nazária",         note: "BEES B2B · QA" }
-  - { date: "jun 2025", title: "AWS Cloud Foundations",      note: "AWS Academy" }
-  - { date: "jan 2026", title: "Intro to Cybersecurity",     note: "Cisco" }
-  - { date: "mai 2026", title: "AWS Cloud Security",         note: "AWS Academy" }
-  - { date: "set 2026", title: "Efetivado + Trinovalabs",    note: "Auxiliar de TI Jr" }
-  - { date: "dez 2026", title: "Formatura",                  note: "Bacharel", highlight: true }
+  - { date: "2023",     title: "Início no iCEV" }
+  - { date: "ago 2024", title: "Estágio na Nazária" }
+  - { date: "jun 2025", title: "AWS Cloud Foundations" }
+  - { date: "jan 2026", title: "Cisco Cybersecurity" }
+  - { date: "mai 2026", title: "AWS Cloud Security" }
+  - { date: "set 2026", title: "Efetivado · Trinovalabs" }
+  - { date: "dez 2026", title: "Formatura", highlight: true }
 
 # status: obra | ar | entregue  (vira o carimbo do card)
 # color:  copper | amber | patina | moss | rust
@@ -135,5 +131,4 @@ toolbox:
   - name: Qualidade & Mobile
     items: [Jest, Vitest, Cypress, Playwright, Sentry, TDD, Flutter]
 
-footer_quote: "Código bom é como madeira bem trabalhada: simples por fora, sólido por dentro."
-footer_sign: "feito à mão em Teresina-PI · atualizado sozinho todo dia"
+footer_sign: "feito em Teresina-PI · atualizado automaticamente pelo GitHub Actions"
