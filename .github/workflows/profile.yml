@@ -34,9 +34,8 @@ jobs:
 
       - name: Gerar SVGs
         env:
-          # PROFILE_TOKEN (token pessoal) inclui os repositórios privados.
-          # Sem ele, o GITHUB_TOKEN padrão conta só o que é público.
-          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          # Token padrão do Actions: lê só dados públicos do perfil.
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate.py
 
       - name: Commit se algo mudou
