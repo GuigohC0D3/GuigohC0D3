@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120" role="img" aria-label="Rodapé"><title>Rodapé</title><defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.7  0.32 0 0 0 -0.13" result="c"/>
+  <feComposite in="c" in2="SourceGraphic" operator="in"/>
+</filter>
+</defs><style>
+.serif{font-family:'Roboto Slab','Rockwell','Zilla Slab','Georgia','Times New Roman',serif;}
+.mono{font-family:'JetBrains Mono','SFMono-Regular','Cascadia Mono','Consolas','Liberation Mono',monospace;}
+.sans{font-family:'Inter','Segoe UI','Helvetica Neue','Helvetica','Arial',sans-serif;}
+</style><line x1="40" y1="20" x2="424.0" y2="20" stroke="#3a2e25"/><line x1="456.0" y1="20" x2="840" y2="20" stroke="#3a2e25"/><path d="M440.0 14 l6 6 l-6 6 l-6 -6 z" fill="#c8743f"/><text x="440.0" y="62" class="serif" font-size="17" fill="#b0a08c" font-weight="400" text-anchor="middle" font-style="italic">“Código bom é como madeira bem trabalhada: simples por fora, sólido por dentro.”</text><text x="440.0" y="96" class="mono" font-size="10.5" fill="#76675a" font-weight="400" text-anchor="middle" letter-spacing="2" >FEITO À MÃO EM TERESINA-PI · ATUALIZADO SOZINHO TODO DIA · 17/12/2026</text></svg>
