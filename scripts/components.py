@@ -403,7 +403,8 @@ def ledger(stats: dict) -> str:
         y += 33
 
     src = ("dados de exemplo · rode o workflow para puxar os reais" if stats["source"] == "demo"
-           else "fonte: API do GitHub · inclui repositórios privados")
+           else "fonte: API do GitHub · inclui repositórios privados" if stats["private_repos"]
+           else "fonte: API do GitHub · só repositórios públicos")
     body.append(text(40, H - 22, f'{src} · {stats["updated"].strftime("%d/%m/%Y %H:%M")}',
                      size=10.5, fill=DIM, kind="mono"))
     return document(W, H, "".join(body), title="Livro de registros")
