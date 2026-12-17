@@ -1,0 +1,52 @@
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "17 9 * * *"        # todo dia, 06:17 em Teresina
+  workflow_dispatch:             # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - "profile.yml"
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install pyyaml
+
+      - name: Gerar SVGs
+        env:
+          # PROFILE_TOKEN (token pessoal) inclui os repositórios privados.
+          # Sem ele, o GITHUB_TOKEN padrão conta só o que é público.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate.py
+
+      - name: Commit se algo mudou
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "chore(perfil): atualiza SVGs [skip ci]"
+            git push
+          fi
