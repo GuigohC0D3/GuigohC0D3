@@ -12,13 +12,6 @@ header:
   stack_line: .NET · React · TypeScript · Django · Node.js
   place: Teresina, PI
 
-# As seções do README são as etapas do pipeline do cabeçalho.
-stages:
-  - { id: about,    title: Sobre }
-  - { id: build,    title: Projetos }
-  - { id: deps,     title: Stack }
-  - { id: metrics,  title: Atividade }
-
 about:
   text: >-
     Desenvolvedor full stack em Teresina-PI. Gosto de levar uma ideia do
@@ -33,26 +26,22 @@ about:
     - { label: Foco,        value: "Arquitetura limpa, testes e CI/CD" }
     - { label: Base,        value: "Teresina · Piauí · Brasil" }
 
-timeline:
-  - { date: "2023",     title: "Início no iCEV" }
-  - { date: "ago 2024", title: "Estágio na Nazária" }
-  - { date: "jun 2025", title: "AWS Cloud Foundations" }
-  - { date: "jan 2026", title: "Cisco Cybersecurity" }
-  - { date: "mai 2026", title: "AWS Cloud Security" }
-  - { date: "set 2026", title: "Efetivado · Trinovalabs" }
-  - { date: "dez 2026", title: "Formatura", highlight: true }
+certifications: [AWS Cloud Foundations, AWS Cloud Security, Cisco Cybersecurity]
 
+# O primeiro projeto com "featured: true" vira o card grande.
+# "show: false" esconde um projeto sem apagá-lo daqui.
 # status: obra | ar | entregue  (vira o carimbo do card)
 # color:  copper | amber | patina | moss | rust
 projects:
   - slug: condohub
+    featured: true
     title: CondoHub
     kicker: SaaS · Condomínios
     status: obra
     color: copper
     description: >-
-      Gestão de condomínio para síndicos: avisos, moradores e rotina do
-      prédio num só lugar. Sendo refeito do zero com ambientes separados.
+      Gestão de condomínio para síndicos: avisos, moradores e a rotina
+      do prédio num só lugar.
     tags: [SaaS, Render, Trinovalabs]
     url: https://trinovalabs.com.br
     private: true
@@ -106,6 +95,7 @@ projects:
     private: false
 
   - slug: app-barbearia
+    show: false
     title: App Barbearia
     kicker: Mobile · Agendamento
     status: entregue
@@ -131,4 +121,10 @@ toolbox:
   - name: Qualidade & Mobile
     items: [Jest, Vitest, Cypress, Playwright, Sentry, TDD, Flutter]
 
-footer_sign: "feito em Teresina-PI · atualizado automaticamente pelo GitHub Actions"
+contacts:
+  - { label: LinkedIn,    logo: linkedin,     url: "https://www.linkedin.com/in/guilherme-ancheschi-werneck-pereira/" }
+  - { label: Portfólio,   logo: googlechrome, url: "https://guilhermeancheschiwerneckpereiraportfoli-g05v.onrender.com" }
+  - { label: Trinovalabs, logo: rocket,       url: "https://trinovalabs.com.br" }
+  - { label: Instagram,   logo: instagram,    url: "https://instagram.com/guigohwerneck" }
+
+footer_sign: "feito em Teresina-PI · atualizado pelo GitHub Actions"
