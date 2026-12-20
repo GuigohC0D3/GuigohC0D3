@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="assets/generated/hero.svg?v=1b94b363" width="66.3%" alt="Guilherme Werneck · Full Stack Developer · .NET · React · TypeScript · Django · Node.js" />
+  <img src="assets/generated/hero.svg?v=5694d03e" width="66.3%" alt="Guilherme Werneck · Full Stack Developer · .NET · React · TypeScript · Django · Node.js" />
   <img src="assets/generated/metrics.svg?v=fa9ac08c" width="32.9%" alt="1833 contribuições e 151 dias ativos nos últimos 12 meses" />
   <br />
   <img src="assets/generated/about.svg?v=e9674941" width="49.7%" alt="Desenvolvedor full stack em Teresina-PI. Gosto de levar uma ideia do rascunho até produção: interface, API, banco e o pipeline que entrega tudo isso. Trabalho com redes, desenvolvimento e QA, e nas horas vagas tiro produtos do papel com o meu estúdio." />
@@ -30,4 +30,4 @@
   <a href="https://instagram.com/guigohwerneck"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=34d399" alt="Instagram" /></a>
 </p>
 
-<img src="assets/generated/footer.svg?v=193fb9e7" width="100%" alt="feito em Teresina-PI · atualizado pelo GitHub Actions" />
+<img src="assets/generated/footer.svg?v=f0c85545" width="100%" alt="feito em Teresina-PI · atualizado pelo GitHub Actions" />
