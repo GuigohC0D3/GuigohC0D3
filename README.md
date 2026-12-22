@@ -4,8 +4,8 @@
 -->
 
 <p align="center">
-  <img src="assets/generated/hero.svg?v=65e7a059" width="66.3%" alt="Guilherme Werneck · Full Stack Developer · .NET · React · TypeScript · Django · Node.js" />
-  <img src="assets/generated/metrics.svg?v=d3a6e2d1" width="32.9%" alt="1855 contribuições e 152 dias ativos nos últimos 12 meses" />
+  <img src="assets/generated/hero.svg?v=1ee9bf0e" width="66.3%" alt="Guilherme Werneck · Full Stack Developer · .NET · React · TypeScript · Django · Node.js" />
+  <img src="assets/generated/metrics.svg?v=708d2639" width="32.9%" alt="1877 contribuições e 153 dias ativos nos últimos 12 meses" />
   <br />
   <img src="assets/generated/about.svg?v=e9674941" width="49.7%" alt="Desenvolvedor full stack em Teresina-PI. Gosto de levar uma ideia do rascunho até produção: interface, API, banco e o pipeline que entrega tudo isso. Trabalho com redes, desenvolvimento e QA, e nas horas vagas tiro produtos do papel com o meu estúdio." />
   <img src="assets/generated/now.svg?v=ac48c886" width="49.7%" alt="Agora: Auxiliar de TI Jr · Nazária Distribuidora · Estúdio: Trinovalabs · sites e sistemas sob medida · Formação: Eng. de Software · iCEV · 2026 · Construindo: CondoHub · SaaS para lava-jatos · Foco: Arquitetura limpa, testes e CI/CD · Base: Teresina · Piauí · Brasil" />
@@ -17,7 +17,7 @@
   <a href="https://trinovalabs.com.br"><img src="assets/generated/project-site-trinovalabs.svg?v=ab99f8a3" width="32.9%" alt="Site Trinovalabs — Landing page do meu estúdio: sites institucionais, landing pages, sistemas sob medida e automações para pequenos negócios." /></a>
   <a href="https://github.com/GuigohC0D3/logforge"><img src="assets/generated/project-logforge.svg?v=93a33110" width="32.9%" alt="LogForge — Agregador distribuído de logs escrito em Go: coleta, encaminha e organiza eventos de vários serviços num ponto central." /></a>
   <br />
-  <img src="assets/generated/chart.svg?v=dc1346c9" width="66.3%" alt="Contribuições por mês nos últimos 12 meses" />
+  <img src="assets/generated/chart.svg?v=29810171" width="66.3%" alt="Contribuições por mês nos últimos 12 meses" />
   <img src="assets/generated/languages.svg?v=cc135418" width="32.9%" alt="Linguagens: Python 91%, C++ 2%, C 2%, Cython 1%, TypeScript 1%, Go 1%, Outras 2%" />
   <br />
   <img src="assets/generated/stack.svg?v=6b384883" width="100%" alt="Stack: Linguagens: TypeScript, JavaScript, C#, Python, Go, Dart, PHP, SQL; Front-end: React, Next.js, Vue, Vite, Tailwind, shadcn/ui, Redux, Zustand, React Query; Back-end: .NET, Node.js, NestJS, Express, Django, DRF, Flask, Laravel, GraphQL; Dados: PostgreSQL, SQL Server, MySQL, MongoDB, Prisma; Infra &amp; DevOps: Docker, Kubernetes, AWS EC2, GitHub Actions, Git Flow, Render; Qualidade &amp; Mobile: Jest, Vitest, Cypress, Playwright, Sentry, TDD, Flutter" />
@@ -30,4 +30,4 @@
   <a href="https://instagram.com/guigohwerneck"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=34d399" alt="Instagram" /></a>
 </p>
 
-<img src="assets/generated/footer.svg?v=4f2b01f1" width="100%" alt="feito em Teresina-PI · atualizado pelo GitHub Actions" />
+<img src="assets/generated/footer.svg?v=3c97bcad" width="100%" alt="feito em Teresina-PI · atualizado pelo GitHub Actions" />
